@@ -8,3 +8,6 @@
 1. **Login**
     - Username: `admin`
     - Password: `20240140072`
+
+**Home**
+- Menampilkan data temporary (tidak pakai database)
