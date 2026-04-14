@@ -14,3 +14,9 @@
 
 **Form**
 - Input data (minimal Nama dan NIM)
+
+## Teknologi yang Digunakan
+- Spring Boot 4.0.5
+- Java 25
+- Thymeleaf
+- Docker
