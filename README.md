@@ -1,5 +1,10 @@
 # Tugas Deploy Pertemuan 6
 
 ## Identitas
-- **Nama**: [NAMA KAMU]
+- **Nama**: Afifah
 - **NIM**: 20240140072
+
+## Fitur Website
+1. **Login**
+    - Username: `admin`
+    - Password: `20240140072`
