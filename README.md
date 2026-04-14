@@ -11,3 +11,6 @@
 
 **Home**
 - Menampilkan data temporary (tidak pakai database)
+
+**Form**
+- Input data (minimal Nama dan NIM)
